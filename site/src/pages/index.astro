@@ -36,12 +36,13 @@ const paragraphs = (text: string) =>
           <span class="md:hidden">{c.heroEyebrowShort ?? c.heroEyebrow}</span><span class="max-md:hidden">{c.heroEyebrow}</span>
         </p>
         <!-- One H1. Phones see the short lead ("NY & NJ"); screen readers and
-             search engines always get the full "New York & New Jersey".
-             On md+ we force "Employment Lawyers" onto its own line so
-             "New York & New Jersey" stays together on a single line even
-             when the figure column grabs more width on huge monitors. -->
-        <h1 class="m-0 font-serif font-medium text-white text-[34px] md:text-[52px] lg:text-[60px] leading-[1.06] md:text-balance">
-          <span class="max-md:sr-only">{c.heroH1Lead}</span><span class="md:hidden" aria-hidden="true">{c.heroH1LeadShort}</span>
+             search engines always get the full "New York & New Jersey". On md+
+             the lead span is nowrap so "New York & New Jersey" stays on a
+             single line, and "Employment Lawyers" sits on its own block below.
+             Lg font sits at 52px (not the earlier 60) so the full lead fits
+             the narrower text column once the figure column grew in v3. -->
+        <h1 class="m-0 font-serif font-medium text-white text-[34px] md:text-[52px] leading-[1.06] md:text-balance">
+          <span class="max-md:sr-only md:whitespace-nowrap">{c.heroH1Lead}</span><span class="md:hidden" aria-hidden="true">{c.heroH1LeadShort}</span>
           <span class="md:block">{c.heroH1Rest}</span>
         </h1>
         <p class="m-0 text-base md:text-lg leading-[1.5] md:leading-[1.55] text-v3-on-navy max-w-[460px]">
@@ -62,8 +63,8 @@ const paragraphs = (text: string) =>
         <img
           src={c.portraitImage}
           alt={c.portraitAlt}
-          width="935"
-          height="623"
+          width="1800"
+          height="1200"
           fetchpriority="high"
           class="w-full h-[190px] sm:h-auto sm:aspect-[3/2] object-cover object-[center_30%] sm:object-center rounded-lg border border-v3-gold/50"
         />
