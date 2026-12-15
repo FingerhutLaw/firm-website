@@ -27,7 +27,7 @@ heroCTAHref: "#consult"
 heroNote: "Free and confidential · No fee unless we win"
 portraitImage: "/images/home/hero-partners.jpg"
 portraitAlt: "Partners Steven Fingerhut and Joshua Friedman outside a Manhattan courthouse"
-heroCaption: "Steven Fingerhut & Joshua Friedman, founding partners"
+heroCaption: "Steven Fingerhut and Joshua Friedman, founding partners"
 
 # --- PHONE NUMBER (used in hero + header + footer) ---
 phone: "(212) 680-4040"

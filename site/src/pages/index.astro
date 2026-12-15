@@ -30,16 +30,19 @@ const paragraphs = (text: string) =>
 >
   <!-- ============ HERO ============ -->
   <section class="on-dark bg-linear-to-b from-v3-navy to-v3-navy-deep">
-    <div class="mx-auto max-w-[1200px] px-5 md:px-10 pt-[26px] pb-5 md:pt-[72px] md:pb-16 flex flex-col lg:flex-row gap-5 lg:gap-14 lg:items-center">
+    <div class="mx-auto max-w-[1320px] px-5 md:px-10 pt-[26px] pb-5 md:pt-[72px] md:pb-16 flex flex-col lg:flex-row gap-5 lg:gap-14 lg:items-center">
       <div class="lg:flex-[1_1_480px] flex flex-col gap-3.5 md:gap-5">
         <p class="v3-eyebrow text-v3-gold text-[12px] md:text-[13px] max-md:tracking-[0.14em]">
           <span class="md:hidden">{c.heroEyebrowShort ?? c.heroEyebrow}</span><span class="max-md:hidden">{c.heroEyebrow}</span>
         </p>
         <!-- One H1. Phones see the short lead ("NY & NJ"); screen readers and
-             search engines always get the full "New York & New Jersey". -->
-        <h1 class="m-0 font-serif font-medium text-white text-[34px] md:text-[52px] lg:text-[60px] leading-[1.06] text-balance">
+             search engines always get the full "New York & New Jersey".
+             On md+ we force "Employment Lawyers" onto its own line so
+             "New York & New Jersey" stays together on a single line even
+             when the figure column grabs more width on huge monitors. -->
+        <h1 class="m-0 font-serif font-medium text-white text-[34px] md:text-[52px] lg:text-[60px] leading-[1.06] md:text-balance">
           <span class="max-md:sr-only">{c.heroH1Lead}</span><span class="md:hidden" aria-hidden="true">{c.heroH1LeadShort}</span>
-          {c.heroH1Rest}
+          <span class="md:block">{c.heroH1Rest}</span>
         </h1>
         <p class="m-0 text-base md:text-lg leading-[1.5] md:leading-[1.55] text-v3-on-navy max-w-[460px]">
           <span class="md:hidden">{c.heroDescriptionShort ?? c.heroDescription}</span><span class="max-md:hidden">{c.heroDescription}</span>
@@ -55,12 +58,12 @@ const paragraphs = (text: string) =>
         <p class="m-0 text-[13px] md:text-sm text-v3-on-navy-soft max-md:text-center">{c.heroNote}</p>
       </div>
 
-      <figure class="lg:flex-[1_1_440px] m-0 flex flex-col gap-2.5 mt-1.5 lg:mt-0">
+      <figure class="lg:flex-[1.3_1_520px] m-0 flex flex-col gap-2.5 mt-1.5 lg:mt-0">
         <img
           src={c.portraitImage}
           alt={c.portraitAlt}
-          width="965"
-          height="643"
+          width="935"
+          height="623"
           fetchpriority="high"
           class="w-full h-[190px] sm:h-auto sm:aspect-[3/2] object-cover object-[center_30%] sm:object-center rounded-lg border border-v3-gold/50"
         />
