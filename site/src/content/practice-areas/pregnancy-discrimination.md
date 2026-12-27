@@ -67,7 +67,7 @@ If you were fired while pregnant:
 
 We build these cases using the timeline, management's comments, and shifting explanations. Schedule a consultation with us before you sign anything.
 
-Learn more: [what to do if you were fired while pregnant or on maternity leave](/blog/fired-while-pregnant-or-on-maternity-leave); [red flags in a severance agreement](/blog/should-you-sign-that-severance-agreement); and [wrongful termination in New York and New Jersey](/practice-areas/wrongful-termination).
+Learn more: [what to know before signing severance while pregnant or on leave](/blog/severance-agreement-pregnant-maternity-leave); [what to do if you were fired while pregnant or on maternity leave](/blog/fired-while-pregnant-or-on-maternity-leave); [red flags in a severance agreement](/blog/should-you-sign-that-severance-agreement); and [wrongful termination in New York and New Jersey](/practice-areas/wrongful-termination).
 
 <aside class="inline-cta" aria-label="Free consultation">
   <p class="inline-cta__headline">Fired or pushed out after announcing a pregnancy?</p>

@@ -102,6 +102,14 @@ faqCategories:
         linkText: "Learn what to look for"
         linkHref: "/blog/laid-off-while-pregnant-restructuring"
 
+      - q: "Should I sign a severance agreement if I’m pregnant or on maternity leave?"
+        a: >-
+          Not right away. Read the agreement, check your deadline and talk to an employment
+          lawyer first. Signing usually waives every claim you could bring, including
+          pregnancy discrimination.
+        linkText: "Read more: what to know before you sign"
+        linkHref: "/blog/severance-agreement-pregnant-maternity-leave"
+
   - title: "Deadlines and timing"
     description: "Employment claims can expire in as little as 180 days. Do not assume you have time."
     items:
