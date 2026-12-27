@@ -194,7 +194,7 @@ Severance agreements give companies peace of mind in two ways:
 
 With those two terms in place, the company doesn't have to worry about you talking or coming back in a year to sue. That's why it wants you to sign quickly, before you talk to a lawyer.
 
-If you think pregnancy played a role, have an employment lawyer review the agreement before you sign. See also: [Should You Sign That Severance Agreement? Five Red Flags](/blog/should-you-sign-that-severance-agreement).
+If you think pregnancy played a role, have an employment lawyer review the agreement before you sign. For what to know before you sign, see [Handed a Severance Agreement While Pregnant or on Maternity Leave?](/blog/severance-agreement-pregnant-maternity-leave) and [Should You Sign That Severance Agreement? Five Red Flags](/blog/should-you-sign-that-severance-agreement).
 
 ### Can an NDA Really Stop You From Talking About It in New York?
 
